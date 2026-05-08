@@ -1,0 +1,263 @@
+- generic [ref=e1]:
+  - navigation [ref=e2]:
+    - link "Alpine Sign Co logo Alpine Sign Co" [ref=e3] [cursor=pointer]:
+      - /url: "#hero"
+      - img "Alpine Sign Co logo" [ref=e4]
+      - generic [ref=e5]: Alpine Sign Co
+    - list [ref=e6]:
+      - listitem [ref=e7]:
+        - link "Services" [ref=e8] [cursor=pointer]:
+          - /url: "#services"
+      - listitem [ref=e9]:
+        - link "Process" [ref=e10] [cursor=pointer]:
+          - /url: "#process"
+      - listitem [ref=e11]:
+        - link "Contact" [ref=e12] [cursor=pointer]:
+          - /url: "#contact"
+      - listitem [ref=e13]:
+        - link "Start Your Project" [ref=e14] [cursor=pointer]:
+          - /url: "#"
+  - generic [ref=e15]:
+    - generic [ref=e18]:
+      - paragraph [ref=e19]: Plymouth, New Hampshire
+      - heading "Your Sign Should Dominate." [level=1] [ref=e20]:
+        - text: Your Sign
+        - emphasis [ref=e21]: Should
+        - text: Dominate.
+      - paragraph [ref=e22]: Built Local. Made to Last.
+      - generic [ref=e23]:
+        - link "Start Your Project" [ref=e24] [cursor=pointer]:
+          - /url: "#"
+          - text: Start Your Project
+          - img [ref=e25]
+        - link "View Services" [ref=e27] [cursor=pointer]:
+          - /url: "#services"
+    - generic [ref=e29]: Scroll
+  - generic [ref=e33]:
+    - generic [ref=e34]:
+      - img [ref=e35]
+      - generic [ref=e38]: Custom Design
+    - generic [ref=e39]:
+      - img [ref=e40]
+      - generic [ref=e42]: CNC Precision Cut
+    - generic [ref=e43]:
+      - img [ref=e44]
+      - generic [ref=e47]: Outdoor Durable
+    - generic [ref=e48]:
+      - img [ref=e49]
+      - generic [ref=e52]: NH Craftsmanship
+    - generic [ref=e53]:
+      - img [ref=e54]
+      - generic [ref=e57]: Installation Available
+  - generic [ref=e59]:
+    - generic [ref=e60]:
+      - generic [ref=e61]:
+        - paragraph [ref=e62]: What We Make
+        - heading "Signs That Get Noticed" [level=2] [ref=e63]:
+          - text: Signs That
+          - emphasis [ref=e64]: Get Noticed
+      - paragraph [ref=e65]: From rustic wood-carved pieces that fit the White Mountains aesthetic, to precision acrylic and PVC — every sign is built to represent your brand and outlast New England weather.
+    - generic [ref=e66]:
+      - generic [ref=e67]:
+        - generic [ref=e68]: "01"
+        - img [ref=e69]
+        - heading "CNC Wood Carved Signs" [level=3] [ref=e72]
+        - paragraph [ref=e73]: Precision-routed cedar, pine, and hardwood — perfect for lodges, campgrounds, and businesses that want authentic New England character.
+      - generic [ref=e74]:
+        - generic [ref=e75]: "02"
+        - img [ref=e76]
+        - heading "PVC & Dimensional Lettering" [level=3] [ref=e78]
+        - paragraph [ref=e79]: Bold, raised letterforms with real depth and presence. Ideal for storefronts, building exteriors, and high-visibility commercial applications.
+      - generic [ref=e80]:
+        - generic [ref=e81]: "03"
+        - img [ref=e82]
+        - heading "Acrylic Signs" [level=3] [ref=e85]
+        - paragraph [ref=e86]: Clean, professional panels that command attention. Light-diffusing properties create beautiful illuminated effects for interior and exterior use.
+      - generic [ref=e87]:
+        - generic [ref=e88]: "04"
+        - img [ref=e89]
+        - heading "Business & Roadside Signs" [level=3] [ref=e92]
+        - paragraph [ref=e93]: High-impact signage for restaurants, retail, tourism, and commercial properties — designed to capture attention from the road and the street.
+      - generic [ref=e94]:
+        - generic [ref=e95]: "05"
+        - img [ref=e96]
+        - heading "Design, Layout & Rendering" [level=3] [ref=e98]
+        - paragraph [ref=e99]: Full-service creative from concept to approval. Detailed 3D renderings show you exactly what your sign will look like before we cut a single piece.
+      - generic [ref=e100]:
+        - generic [ref=e101]: "06"
+        - img [ref=e102]
+        - heading "Installation Available" [level=3] [ref=e105]
+        - paragraph [ref=e106]: We don't just hand you a sign and wish you luck. Our team handles professional installation throughout New Hampshire and the surrounding region.
+  - generic [ref=e107]:
+    - generic: PROCESS
+    - generic [ref=e108]:
+      - generic [ref=e109]:
+        - paragraph [ref=e110]: How It Works
+        - heading "From Idea to Installation" [level=2] [ref=e111]:
+          - text: From
+          - emphasis [ref=e112]: Idea
+          - text: to
+          - text: Installation
+        - paragraph [ref=e113]: A straightforward four-step process built around clear communication and zero surprises.
+      - generic [ref=e114]:
+        - generic [ref=e115]:
+          - generic [ref=e116]: "01"
+          - heading "Consultation" [level=3] [ref=e117]
+          - paragraph [ref=e118]: We start with your goals, location, and brand. Understanding the context is how we design something that actually works for you.
+        - generic [ref=e119]:
+          - generic [ref=e120]: "02"
+          - heading "Design & Mockups" [level=3] [ref=e121]
+          - paragraph [ref=e122]: We produce detailed renderings and layout variations. You see it before we build it, and we refine until it's exactly right.
+        - generic [ref=e123]:
+          - generic [ref=e124]: "03"
+          - heading "Fabrication" [level=3] [ref=e125]
+          - paragraph [ref=e126]: CNC-cut with precision, finished by hand. Every sign is produced in-house in Plymouth, NH using materials selected for durability and beauty.
+        - generic [ref=e127]:
+          - generic [ref=e128]: "04"
+          - heading "Delivery & Install" [level=3] [ref=e129]
+          - paragraph [ref=e130]: We deliver and install throughout the White Mountains region. The job isn't done until your sign is mounted and you're satisfied.
+  - generic [ref=e133]:
+    - generic [ref=e134]:
+      - paragraph [ref=e135]: Ready?
+      - heading "Let's Make Something That Gets Noticed" [level=2] [ref=e136]:
+        - text: Let's Make Something
+        - text: That
+        - emphasis [ref=e137]: Gets Noticed
+    - link "Request a Design Consultation" [ref=e138] [cursor=pointer]:
+      - /url: "#"
+      - text: Request a Design Consultation
+      - img [ref=e139]
+  - generic [ref=e143]:
+    - generic [ref=e144]:
+      - paragraph [ref=e145]: Get In Touch
+      - heading "Let's Talk About Your Project" [level=2] [ref=e146]:
+        - text: Let's Talk
+        - emphasis [ref=e147]: About Your
+        - text: Project
+      - paragraph [ref=e148]: Have a question or ready to get started? Send us a message and we'll follow up within one business day.
+      - generic [ref=e149]:
+        - generic [ref=e150]:
+          - img [ref=e151]
+          - generic [ref=e153]:
+            - generic [ref=e154]: Email
+            - generic [ref=e155]: info@AlpineSignCo.com
+        - generic [ref=e156]:
+          - img [ref=e157]
+          - generic [ref=e159]:
+            - generic [ref=e160]: Phone
+            - generic [ref=e161]: (603) 412-2171
+        - generic [ref=e162]:
+          - img [ref=e163]
+          - generic [ref=e166]:
+            - generic [ref=e167]: Location
+            - generic [ref=e168]: Plymouth, NH
+    - generic [ref=e169]:
+      - generic [ref=e170]:
+        - generic [ref=e171]:
+          - generic [ref=e172]: Name
+          - textbox "Name" [ref=e173]:
+            - /placeholder: Your name
+        - generic [ref=e174]:
+          - generic [ref=e175]: Email
+          - textbox "Email" [ref=e176]:
+            - /placeholder: your@email.com
+      - generic [ref=e177]:
+        - generic [ref=e178]:
+          - generic [ref=e179]: Phone
+          - textbox "Phone" [ref=e180]:
+            - /placeholder: (603) 000-0000
+        - generic [ref=e181]:
+          - generic [ref=e182]: Date Needed
+          - textbox "Date Needed" [ref=e183]
+      - generic [ref=e184]:
+        - generic [ref=e185]: Message
+        - textbox "Message" [ref=e186]:
+          - /placeholder: Tell us about your project…
+      - button "Send Message" [ref=e187] [cursor=pointer]:
+        - text: Send Message
+        - img [ref=e188]
+  - contentinfo [ref=e190]:
+    - generic [ref=e192]:
+      - img "Alpine Sign Co" [ref=e194]
+      - list [ref=e195]:
+        - listitem [ref=e196]:
+          - link "Home" [ref=e197] [cursor=pointer]:
+            - /url: "#hero"
+        - listitem [ref=e198]:
+          - link "Services" [ref=e199] [cursor=pointer]:
+            - /url: "#services"
+        - listitem [ref=e200]:
+          - link "Process" [ref=e201] [cursor=pointer]:
+            - /url: "#process"
+        - listitem [ref=e202]:
+          - link "Contact" [ref=e203] [cursor=pointer]:
+            - /url: "#contact"
+      - generic [ref=e204]: © 2025 Alpine Sign Co. Plymouth, NH.
+  - dialog "Start Your Project" [ref=e205]:
+    - generic [ref=e206]:
+      - generic [ref=e207]: Alpine Sign Co — Start Your Project
+      - button "Close quiz" [ref=e208] [cursor=pointer]:
+        - img [ref=e209]
+    - generic [ref=e213]:
+      - generic:
+        - paragraph: Question 1 of 4
+        - heading "What is the name of your company?" [level=2]
+        - textbox "Your company name": White Mountain Lodge
+      - generic:
+        - paragraph: Question 2 of 4
+        - heading "How can we reach you?" [level=2]
+        - generic:
+          - generic:
+            - paragraph: Your Name
+            - textbox "Full name": Jane Doe
+          - generic:
+            - paragraph: Email Address
+            - textbox "your@email.com": jane@whitemtnlodge.com
+          - generic:
+            - paragraph: Phone Number
+            - textbox "(603) 000-0000"
+      - generic:
+        - paragraph: Question 3 of 4
+        - heading "What size sign are you thinking?" [level=2]
+        - generic:
+          - generic:
+            - generic: Small
+            - generic: Up to 2ft × 2ft
+          - generic:
+            - generic: Medium
+            - generic: 2ft × 4ft — 3ft × 6ft
+          - generic:
+            - generic: Large
+            - generic: 4ft × 8ft and up
+          - generic:
+            - generic: Custom
+            - generic: Let's figure it out
+          - generic:
+            - generic: Multiple
+            - generic: I need more than one
+          - generic:
+            - generic: Not Sure Yet
+            - generic: Help me decide
+      - generic [ref=e262]:
+        - paragraph [ref=e263]: Question 4 of 4
+        - heading "Do you have a logo you'd like to use?" [level=2] [ref=e264]
+        - generic [ref=e265] [cursor=pointer]:
+          - button "Upload your logo" [active] [ref=e266]
+          - img [ref=e267]
+          - paragraph [ref=e269]: Drag & drop your logo here
+          - paragraph [ref=e270]: PNG, JPG, SVG, PDF, AI, EPS — up to 20 MB
+        - generic [ref=e272] [cursor=pointer]: Skip — I'll send it later
+      - generic:
+        - generic:
+          - generic:
+            - img
+          - heading "We're on it." [level=2]
+          - paragraph: Thanks for reaching out. Someone from Alpine Sign Co will contact you within one business day to discuss your project.
+          - button "Close":
+            - text: Close
+            - img
+    - generic [ref=e218]:
+      - generic [ref=e219]: Press Enter ↵ to continue
+      - button "Submit" [ref=e273] [cursor=pointer]:
+        - text: Submit
+        - img [ref=e274]
